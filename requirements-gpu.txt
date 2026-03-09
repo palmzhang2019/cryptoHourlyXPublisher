@@ -1,0 +1,15 @@
+# 可选：千问 (Qwen) 大模型 + GPU 推理
+# 在已激活的虚拟环境中安装: pip install -r requirements-gpu.txt
+# 若使用 CUDA，请先按 PyTorch 官方文档安装对应 CUDA 版本的 torch，再安装本文件其余依赖
+
+# PyTorch (GPU)：请根据 CUDA 版本二选一安装，见 https://pytorch.org/get-started/locally/
+# CUDA 11.8: pip install torch --index-url https://download.pytorch.org/whl/cu118
+# CUDA 12.1: pip install torch --index-url https://download.pytorch.org/whl/cu121
+# CPU 仅测试: pip install torch
+
+# 千问 / 通用大模型推理（安装完 torch 后再装）
+transformers>=4.37.0
+accelerate>=0.25.0
+sentencepiece>=0.1.99
+# 可选：vLLM 做高并发 GPU 推理
+# vllm
